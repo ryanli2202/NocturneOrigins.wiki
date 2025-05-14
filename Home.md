@@ -1,0 +1,1 @@
+I made this as my first public mod for Minecraft Forge, mostly just to practice programming and trying to get better as a first year computer science student. I hope people can use this as a basis for their own mods or maybe use it in mod-packs. Any suggestions are welcome, I wanted this to be open source since I made this more so as a template than anything else. 
